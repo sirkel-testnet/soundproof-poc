@@ -1,0 +1,16 @@
+# Dependencies
+**/node_modules
+
+# Build output from frontend
+/frontend/build
+
+# ZK temporary and trusted setup files
+*.ptau
+witness.wtns
+proof.json
+public.json
+circuit_0000.zkey
+
+# Misc
+.DS_Store
+npm-debug.log*
